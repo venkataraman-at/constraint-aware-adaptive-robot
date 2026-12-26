@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+*.key
+
+# ROS 2 build artifacts
+install/
+log/
+build/
+
+# Generated logs and results
+*.jsonl
+*.csv
+logs/
+.hsr_gpt_hri/
+latency_*.json
+hard_stop_log*
+baseline_violations*
+simulation_results*
+
+# Generated plots
+*.png
+*.pdf
+!docs/*.png
+
+# Audio scratch files
+*.wav
+*.flac
+
+# Model caches
+*.pt
+*.bin
+.cache/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
