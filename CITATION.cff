@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: Constraint-Aware Adaptive Robot for Pediatric Radiotherapy
+message: If you reference this work, please cite the thesis below.
+type: software
+authors:
+  - given-names: Athmavidya
+    family-names: Venkataraman
+    affiliation: Northeastern University
+repository-code: >-
+  https://github.com/venkataraman-at/constraint-aware-adaptive-robot
+abstract: >-
+  A phase-aware ROS 2 control architecture for the Toyota Human Support
+  Robot that synchronises socially assistive behaviour with the clinical
+  radiotherapy workflow, enforcing a verified 27.9 ms mean hard stop on
+  beam-on against a 100 ms safety threshold.
+keywords:
+  - robotics
+  - ROS 2
+  - human-robot interaction
+  - safety-critical systems
+  - socially assistive robotics
+  - real-time systems
+license: MIT
+date-released: '2026-04-01'
+references:
+  - type: thesis
+    title: Constraint-Aware Adaptive Robot for Pediatric Radiotherapy
+    authors:
+      - given-names: Athmavidya
+        family-names: Venkataraman
+    institution:
+      name: Northeastern University, Khoury College of Computer Sciences
+    thesis-type: Master's thesis
+    year: 2026

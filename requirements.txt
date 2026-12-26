@@ -1,0 +1,24 @@
+# Core numerics
+numpy>=1.24
+scipy>=1.10
+
+# Speech recognition
+openai-whisper>=20231117
+soundfile>=0.12
+sounddevice>=0.4.6
+
+# Text to speech
+pyttsx3>=2.90
+# System dependency: espeak  (sudo apt install espeak)
+
+# Memory / embeddings
+sentence-transformers>=2.2
+
+# LLM client
+requests>=2.31
+
+# Analysis and plotting
+matplotlib>=3.7
+
+# ROS 2 Humble provides: rclpy, std_msgs, geometry_msgs,
+# control_msgs, trajectory_msgs, std_srvs
