@@ -7,6 +7,8 @@ stop deterministically the moment the treatment beam fires.
 M.S. Robotics thesis, Northeastern University (RIVeR Lab), April 2026.
 Advisor: Dr. Taskin Padir.
 
+Full thesis: [docs/thesis.pdf](docs/thesis.pdf)
+
 ![ROS 2 Humble](https://img.shields.io/badge/ROS%202-Humble-blue)
 ![Python 3.10](https://img.shields.io/badge/Python-3.10-blue)
 ![Hard stop 27.9 ms](https://img.shields.io/badge/hard%20stop-27.9%20ms-brightgreen)
@@ -54,6 +56,8 @@ Four concurrent layers inside a single multi-threaded node:
 - **Interaction gating** — pre-inference state check plus token-stream interception
 - **Social modulation** — prosody, gesture amplitude and persona per phase
 - **Memory** — 384-dim `all-MiniLM-L6-v2` embeddings, top-k cosine retrieval
+
+![System architecture](docs/images/architecture.png)
 
 ### The hard stop
 
@@ -106,6 +110,10 @@ subscribes and assembles them per cycle; hard-stop latencies are written directl
 floor of the architecture, dominated by `os.system()` fork overhead and OS thread
 scheduling.
 
+![Latency by phase](docs/images/latency_by_phase.png)
+
+![Latency distribution](docs/images/latency_distribution.png)
+
 ### Baseline comparison
 
 `llm_convo_baseline.py` is the same controller with the phase gates removed and
@@ -130,6 +138,10 @@ hsr_hri/
 analysis/
   plot_latency.py              per-phase latency, CIs, distributions
   plot_baseline_comparison.py  system vs baseline: violations, hard stop, summary table
+docs/
+  SETUP.md                  environment, install, ROS 2 interface table
+  thesis.pdf                full thesis
+  images/                   architecture and results figures
 ```
 
 ## Running it
@@ -153,7 +165,9 @@ firing `BEAM_ON`, so the interrupt always lands while the robot is **mid-speech*
 the worst case, not the easy one. One cycle is ~22 s, so 100 cycles runs unattended
 in about 37 minutes.
 
-Requires `OPENAI_API_KEY` in the environment. ROS 2 Humble, Ubuntu 22.04, Python 3.10.
+![Clinical cycle timeline](docs/images/cycle_timeline.png)
+
+Requires `OPENAI_API_KEY` in the environment.
 
 ## Scope and limitations
 
